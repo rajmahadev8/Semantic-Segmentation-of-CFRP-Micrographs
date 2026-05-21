@@ -253,9 +253,9 @@ Example application scenarios were provided in the project documentation. :conte
 ├── notebooks/
 │   └── U_Net.ipynb
 ├── data/
-│   ├── raw_images/
-├── models/
-│   └── unet_model.h5
+│   ├── raw_images/train_img_1.jpg
+│   ├── raw_images/train_img_2.jpg
+│   └── raw_images/train_img_3.jpg
 ├── README.md
 └── requirements.txt
 ```
