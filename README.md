@@ -250,12 +250,7 @@ Example application scenarios were provided in the project documentation. :conte
 # 📂 Repository Structure
 
 ```bash
-├── notebooks/
-│   └── U_Net.ipynb
-├── data/
-│   ├── raw_images/train_img_1.jpg
-│   ├── raw_images/train_img_2.jpg
-│   └── raw_images/train_img_3.jpg
+├── U_Net.ipynb
 ├── README.md
 └── requirements.txt
 ```
