@@ -251,18 +251,9 @@ Example application scenarios were provided in the project documentation. :conte
 
 ```bash
 ├── notebooks/
-│   ├── Data_Preprocessing.ipynb
-│   ├── U_Net_Training.ipynb
-│   ├── Evaluation.ipynb
-│   └── Final_Project.ipynb
+│   └── U_Net.ipynb
 ├── data/
 │   ├── raw_images/
-│   ├── masks/
-│   └── patches/
-├── figures/
-│   ├── predictions/
-│   ├── overlays/
-│   └── segmentation_results/
 ├── models/
 │   └── unet_model.h5
 ├── README.md
